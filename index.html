@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Helping Hands Foundation | Section 8 Company</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #0b5ed7;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h2 {
+      font-size: 24px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 500px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #0b5ed7, #198754);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 28px;
+      background: white;
+      color: #0b5ed7;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+    /* General Section */
+    section {
+      padding: 70px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #0b5ed7;
+    }
+
+    section p {
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    /* Activity Cards */
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      width: 280px;
+      padding: 30px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #198754;
+    }
+
+    /* Registration Process */
+    .process {
+      background: #eaf2ff;
+    }
+
+    .steps {
+      max-width: 850px;
+      margin: 30px auto;
+      text-align: left;
+    }
+
+    .step {
+      background: white;
+      padding: 25px;
+      margin: 20px 0;
+      border-left: 6px solid #0b5ed7;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .step h3 {
+      color: #0b5ed7;
+      margin-bottom: 15px;
+      font-size: 23px;
+    }
+
+    .step p {
+      margin-bottom: 12px;
+    }
+
+    .step ul {
+      margin: 15px 0 15px 25px;
+    }
+
+    .step ul li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    /* Contact */
+    .contact {
+      background: #198754;
+      color: white;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    .contact p {
+      margin: 8px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      section {
+        padding: 50px 5%;
+      }
+
+      .step {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2>Helping Hands Foundation</h2>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Activities</a></li>
+      <li><a href="#process">Registration</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Welcome to Helping Hands Foundation</h1>
+
+      <p>
+        We are a Section 8 Company working for education,
+        social welfare, healthcare and community development.
+      </p>
+
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Our Section 8 Company</h2>
+
+    <p>
+      A Section 8 Company is a non-profit organization formed
+      to promote charitable and social objectives. Any income or
+      profit earned is used for the organization's objectives and
+      is not distributed to members.
+    </p>
+  </section>
+
+
+  <!-- Activities -->
+  <section id="services">
+    <h2>Our Activities</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>📚 Education</h3>
+        <p>
+          Supporting students through education programs,
+          training and skill development.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>❤️ Healthcare</h3>
+        <p>
+          Creating healthcare awareness and supporting
+          community health initiatives.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🤝 Social Welfare</h3>
+        <p>
+          Working for community development and helping
+          people in need.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Registration Process -->
+  <section class="process" id="process">
+
+    <h2>Section 8 Company Registration Process</h2>
+
+    <div class="steps">
+
+
+      <!-- Step 1 -->
+      <div class="step">
+        <h3>Step 1: Select the Company Name</h3>
+
+        <p>
+          First, choose a suitable name for your Section 8 Company.
+          The name should reflect the main objective of the organization.
+        </p>
+
+        <p><strong>Examples:</strong></p>
+
+        <ul>
+          <li>Helping Hands Foundation</li>
+          <li>Bright Future Foundation</li>
+          <li>Education for All Foundation</li>
+        </ul>
+
+        <p>
+          The proposed company name should be checked for availability
+          before submitting the registration application.
+        </p>
+      </div>
+
+
+      <!-- Step 2 -->
+      <div class="step">
+        <h3>Step 2: DSC and Director Details</h3>
+
+        <p>
+          The next step is to arrange the Digital Signature Certificate
+          and collect the required details of the proposed directors.
+        </p>
+
+        <p><strong>What is DSC?</strong></p>
+
+        <p>
+          DSC means Digital Signature Certificate. It is used to
+          electronically sign documents and forms submitted online.
+        </p>
+
+        <p><strong>Director Details Required:</strong></p>
+
+        <ul>
+          <li>Full Name</li>
+          <li>PAN Card</li>
+          <li>Aadhaar Card or Identity Proof</li>
+          <li>Address Proof</li>
+          <li>Email ID</li>
+          <li>Mobile Number</li>
+          <li>Passport Size Photograph</li>
+        </ul>
+      </div>
+
+
+      <!-- Step 3 -->
+      <div class="step">
+        <h3>Step 3: Prepare MOA and AOA</h3>
+
+        <p>
+          MOA means Memorandum of Association and AOA means
+          Articles of Association.
+        </p>
+
+        <p><strong>MOA:</strong></p>
+
+        <p>
+          MOA explains why the Section 8 Company is being established
+          and describes its main objectives.
+        </p>
+
+        <p><strong>AOA:</strong></p>
+
+        <p>
+          AOA contains the internal rules for managing and operating
+          the company.
+        </p>
+
+        <p>
+          These documents are important for the company incorporation process.
+        </p>
+      </div>
+
+
+      <!-- Step 4 -->
+      <div class="step">
+        <h3>Step 4: Submit Application to MCA</h3>
+
+        <p>
+          After preparing the required documents, the incorporation
+          application is submitted through the Ministry of Corporate
+          Affairs portal.
+        </p>
+
+        <p><strong>Application includes:</strong></p>
+
+        <ul>
+          <li>Company details</li>
+          <li>Director details</li>
+          <li>Registered office details</li>
+          <li>MOA and AOA</li>
+          <li>Required declarations and supporting documents</li>
+        </ul>
+
+        <p>
+          The submitted application is then reviewed by the authorities.
+        </p>
+      </div>
+
+
+      <!-- Step 5 -->
+      <div class="step">
+        <h3>Step 5: Receive Certificate of Incorporation</h3>
+
+        <p>
+          If the application and documents are approved, the
+          Certificate of Incorporation is issued.
+        </p>
+
+        <p>
+          This certificate confirms that the Section 8 Company has
+          been legally incorporated.
+        </p>
+
+        <p>
+          The company can then proceed with the next applicable
+          registrations and operational requirements.
+        </p>
+      </div>
+
+
+      <!-- Step 6 -->
+      <div class="step">
+        <h3>Step 6: Open Bank Account and Complete Registrations</h3>
+
+        <p>
+          After incorporation, the organization can open a bank account
+          in the name of the company.
+        </p>
+
+        <p><strong>Common documents may include:</strong></p>
+
+        <ul>
+          <li>Certificate of Incorporation</li>
+          <li>Company PAN</li>
+          <li>MOA and AOA</li>
+          <li>Board Resolution, if required</li>
+          <li>Authorized signatory details</li>
+        </ul>
+
+        <p>
+          Other registrations such as TAN or GST may be required
+          depending on the activities and applicable laws.
+        </p>
+      </div>
+
+
+      <!-- Step 7 -->
+      <div class="step">
+        <h3>Step 7: Apply for 12AB and 80G if Eligible</h3>
+
+        <p>
+          Eligible charitable organizations may apply for registrations
+          such as 12AB and 80G under the applicable Income Tax provisions.
+        </p>
+
+        <p><strong>12AB:</strong></p>
+
+        <p>
+          Subject to applicable conditions and compliance, 12AB
+          registration can help an eligible organization claim
+          income-tax exemption benefits.
+        </p>
+
+        <p><strong>80G:</strong></p>
+
+        <p>
+          Subject to eligibility and approval, 80G can allow eligible
+          donors to claim tax deductions on qualifying donations.
+        </p>
+
+        <p>
+          Proper records, accounts and compliance are important for
+          maintaining applicable registrations.
+        </p>
+      </div>
+
+
+    </div>
+  </section>
+
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: info@helpinghandsfoundation.org</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>India</p>
+
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Helping Hands Foundation | Section 8 Company</p>
+  </footer>
+
+</body>
+</html>
